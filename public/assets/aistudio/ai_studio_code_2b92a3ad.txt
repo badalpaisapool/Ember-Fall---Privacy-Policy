@@ -1,0 +1,19 @@
+Create a clean, fast, mobile-friendly static website (HTML/CSS) for the Android app "Ember Fall - Earn Without Any Skill" (Package Name: com.aistudio.earnarena.qwkrmz, Developer Contact Email: payment.app.9090@gmail.com).
+
+1. Serve a complete, Google Play Policy–compliant Privacy Policy at "/" and "/privacy-policy" clearly disclosing:
+   - App Identity: "Ember Fall - Earn Without Any Skill" (com.aistudio.earnarena.qwkrmz)
+   - Authentication & Cloud Backend: Google Sign-In via Firebase Authentication, Cloud Firestore database, and Firebase App Check for fraud/bot prevention
+   - Advertising: Google AdMob (App Open, Anchored Adaptive Banner, Interstitial, Rewarded Video, and Native Advanced ads) and use of the Advertising ID (AD_ID)
+   - Location Data: Approximate/precise device location (GPS) used strictly to display local currency, regional leaderboards, and payout eligibility (India vs International)
+   - Media / Photos: Zero-permission Android Photo Picker used only when optional payment proof screenshots are selected (no broad gallery/storage permission)
+   - Affiliate Shopping Links: External shopping partner links with clear disclosure
+   - Payout Processing (strictly accurate):
+     • India users: UPI and domestic Indian retail vouchers (Flipkart, Meesho, Shopsy, Myntra)
+     • International users (outside India): Direct Bank Transfer only — collects beneficiary full name, bank name, account number / IBAN / PIX key, routing / SWIFT / BIC / sort code / BSB, email, and residential address required to process cross-border bank transfers from India (no PayPal, Wise wallet, or foreign gift cards)
+   - Security & Retention: Data encrypted in transit, stored securely on Firebase, retained while account is active or as required by financial/audit records
+   - Account & Data Deletion: Clear step-by-step instructions to request account and data deletion by emailing payment.app.9090@gmail.com
+   - Children's Privacy: Not directed to children under 13; real-value payouts require eligible age (18+ or parental consent per local law)
+   - User Rights: GDPR, CCPA/CPRA, and India DPDP Act rights (access, correction, deletion)
+
+2. Serve a plain-text file at "/app-ads.txt" with the exact single line (no HTML tags):
+   google.com, pub-2958305828877534, DIRECT, f08c47fec0942fa0
